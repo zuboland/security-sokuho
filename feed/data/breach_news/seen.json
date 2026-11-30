@@ -4639,6 +4639,16 @@
    "certain": false,
    "name": null,
    "incident": "news-1bfaxda"
+  },
+  {
+   "source": "snext",
+   "url": "https://www.security-next.com/193520",
+   "date": "2026-11-30T08:16:00.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1av8khd"
   }
  ]
 }
