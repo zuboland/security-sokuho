@@ -4652,6 +4652,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/193492",
+   "date": "2026-11-30T06:35:55.000Z",
+   "leak": true,
+   "count": null,
+   "certain": false,
+   "name": "ピックゴー",
+   "incident": "news-bq9383"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/193520",
    "date": "2026-11-30T08:16:00.000Z",
    "leak": false,
