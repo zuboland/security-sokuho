@@ -4812,6 +4812,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/193159",
+   "date": "2026-12-01T12:36:02.000Z",
+   "leak": true,
+   "count": null,
+   "certain": true,
+   "name": null,
+   "incident": "news-parnf1"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/193571",
    "date": "2026-12-01T13:35:57.000Z",
    "leak": false,
