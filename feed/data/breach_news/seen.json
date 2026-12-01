@@ -4802,6 +4802,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/193454",
+   "date": "2026-12-01T10:00:00.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-dfcyl5"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/193565",
    "date": "2026-12-01T12:26:50.000Z",
    "leak": true,
