@@ -4899,6 +4899,16 @@
    "certain": false,
    "name": null,
    "incident": "news-12513jj"
+  },
+  {
+   "source": "snext",
+   "url": "https://www.security-next.com/193697",
+   "date": "2026-12-03T05:42:24.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-11b2agm"
   }
  ]
 }
