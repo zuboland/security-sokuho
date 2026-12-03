@@ -2,16 +2,6 @@
  "items": [
   {
    "source": "snext",
-   "url": "https://www.security-next.com/192322",
-   "date": "2026-11-03T23:50:44.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-acumbk"
-  },
-  {
-   "source": "snext",
    "url": "https://www.security-next.com/192328",
    "date": "2026-11-04T00:15:58.000Z",
    "leak": false,
@@ -4929,6 +4919,16 @@
    "certain": false,
    "name": "marble ASP",
    "incident": "news-o0q5eo"
+  },
+  {
+   "source": "snext",
+   "url": "https://www.security-next.com/193746",
+   "date": "2026-12-03T23:33:56.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-10xbs8b"
   }
  ]
 }
