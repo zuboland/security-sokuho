@@ -4902,6 +4902,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/193709",
+   "date": "2026-12-03T02:19:59.000Z",
+   "leak": true,
+   "count": null,
+   "certain": false,
+   "name": "109シネマズ",
+   "incident": "news-1xdmgse"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/193697",
    "date": "2026-12-03T05:42:24.000Z",
    "leak": false,
