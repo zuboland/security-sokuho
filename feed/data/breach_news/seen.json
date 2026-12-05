@@ -2,16 +2,6 @@
  "items": [
   {
    "source": "snext",
-   "url": "https://www.security-next.com/192398",
-   "date": "2026-11-05T04:45:02.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-fxayal"
-  },
-  {
-   "source": "snext",
    "url": "https://www.security-next.com/192391",
    "date": "2026-11-05T08:15:22.000Z",
    "leak": false,
