@@ -2,16 +2,6 @@
  "items": [
   {
    "source": "snext",
-   "url": "https://www.security-next.com/192460",
-   "date": "2026-11-09T11:13:30.000Z",
-   "leak": true,
-   "count": null,
-   "certain": false,
-   "name": "ネットマイル",
-   "incident": "news-hz0izj"
-  },
-  {
-   "source": "snext",
    "url": "https://www.security-next.com/192347",
    "date": "2026-11-09T12:27:52.000Z",
    "leak": false,
