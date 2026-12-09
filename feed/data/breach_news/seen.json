@@ -2,66 +2,6 @@
  "items": [
   {
    "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56712.html",
-   "date": "2026-11-09T23:00:03.000Z",
-   "leak": true,
-   "count": null,
-   "certain": false,
-   "name": "システム事業者には求めていない",
-   "incident": "news-1oekk8d"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56713.html",
-   "date": "2026-11-09T23:00:06.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-1btu5k0"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56714.html",
-   "date": "2026-11-09T23:00:08.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-mbw2e3"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56715.html",
-   "date": "2026-11-09T23:00:12.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-jxzfwu"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56716.html",
-   "date": "2026-11-09T23:00:17.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-1uwji01"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56717.html",
-   "date": "2026-11-09T23:00:20.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-10nzqac"
-  },
-  {
-   "source": "scan",
    "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56718.html",
    "date": "2026-11-09T23:05:02.000Z",
    "leak": false,
@@ -4799,6 +4739,16 @@
    "certain": false,
    "name": null,
    "incident": "news-lnlkrh"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57004.html",
+   "date": "2026-12-09T23:00:03.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-f51w11"
   }
  ]
 }
