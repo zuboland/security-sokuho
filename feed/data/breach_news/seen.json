@@ -1,126 +1,6 @@
 {
  "items": [
   {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56718.html",
-   "date": "2026-11-09T23:05:02.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-ly2fjz"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56719.html",
-   "date": "2026-11-09T23:05:06.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-btivvm"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56720.html",
-   "date": "2026-11-09T23:05:10.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-1cvlf4i"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56721.html",
-   "date": "2026-11-09T23:05:14.000Z",
-   "leak": true,
-   "count": null,
-   "certain": true,
-   "name": "料理王国ウェブマガジン",
-   "incident": "news-12umar3"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56722.html",
-   "date": "2026-11-09T23:05:18.000Z",
-   "leak": true,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-1mkw40o"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56723.html",
-   "date": "2026-11-09T23:05:21.000Z",
-   "leak": true,
-   "count": null,
-   "certain": true,
-   "name": "SHOGUN BURGER公式アプリ",
-   "incident": "news-zo2abp"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56724.html",
-   "date": "2026-11-09T23:05:25.000Z",
-   "leak": true,
-   "count": 300000,
-   "certain": true,
-   "name": null,
-   "incident": "news-5mn7s6"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56725.html",
-   "date": "2026-11-09T23:05:28.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-253gib"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56726.html",
-   "date": "2026-11-09T23:05:31.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-1vpwjos"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56727.html",
-   "date": "2026-11-09T23:05:35.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-1tg092x"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56728.html",
-   "date": "2026-11-09T23:10:03.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-ggenqi"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/10/56729.html",
-   "date": "2026-11-09T23:10:05.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-ctoyqv"
-  },
-  {
    "source": "snext",
    "url": "https://www.security-next.com/192553",
    "date": "2026-11-09T23:40:29.000Z",
@@ -4749,6 +4629,106 @@
    "certain": false,
    "name": null,
    "incident": "news-f51w11"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57005.html",
+   "date": "2026-12-09T23:05:03.000Z",
+   "leak": true,
+   "count": null,
+   "certain": true,
+   "name": null,
+   "incident": "news-xgceig"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57006.html",
+   "date": "2026-12-09T23:05:05.000Z",
+   "leak": true,
+   "count": 14097,
+   "certain": true,
+   "name": "RUNNET",
+   "incident": "news-1g3v9r"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57007.html",
+   "date": "2026-12-09T23:05:07.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-bh2zn6"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html",
+   "date": "2026-12-09T23:05:10.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-193rtdd"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57009.html",
+   "date": "2026-12-09T23:05:13.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1clik10"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57010.html",
+   "date": "2026-12-09T23:05:15.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1d7iqy2"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57011.html",
+   "date": "2026-12-09T23:05:18.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1glinfr"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57012.html",
+   "date": "2026-12-09T23:05:19.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-12b9z80"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57013.html",
+   "date": "2026-12-09T23:15:03.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-6xo5el"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57014.html",
+   "date": "2026-12-09T23:20:02.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1m6di7y"
   }
  ]
 }
