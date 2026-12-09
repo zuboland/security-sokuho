@@ -1,0 +1,7 @@
+{
+ "summary_ja": "PDFソフト「Adobe Acrobat」と「Adobe Reader」に、安全上の弱点が見つかったと公表されました。細工されたPDFファイルを開くと、悪意のある操作を受けるおそれがあります。",
+ "who_ja": "パソコンでAdobe AcrobatやAdobe Readerを使ってPDFを見ている方に関係します。",
+ "action_ja": "PDFソフトを開いて「ヘルプ」から「アップデートの有無をチェック」を選び、更新があれば適用してください。",
+ "model": "pc:opus",
+ "created_at": "2026-12-09T04:05:09.913Z"
+}
