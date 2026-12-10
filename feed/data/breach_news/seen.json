@@ -2,26 +2,6 @@
  "items": [
   {
    "source": "snext",
-   "url": "https://www.security-next.com/192553",
-   "date": "2026-11-09T23:40:29.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-lh6xjq"
-  },
-  {
-   "source": "snext",
-   "url": "https://www.security-next.com/192536",
-   "date": "2026-11-09T23:58:56.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-1mdwdsz"
-  },
-  {
-   "source": "snext",
    "url": "https://www.security-next.com/192559",
    "date": "2026-11-10T00:48:02.000Z",
    "leak": false,
