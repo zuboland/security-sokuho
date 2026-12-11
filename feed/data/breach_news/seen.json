@@ -1,16 +1,6 @@
 {
  "items": [
   {
-   "source": "snext",
-   "url": "https://www.security-next.com/192575",
-   "date": "2026-11-11T13:59:42.000Z",
-   "leak": true,
-   "count": null,
-   "certain": false,
-   "name": "ラクスル",
-   "incident": "news-1r3aszu"
-  },
-  {
    "source": "scan",
    "url": "https://scan.netsecurity.ne.jp/article/2026/11/12/56748.html",
    "date": "2026-11-11T23:00:03.000Z",
