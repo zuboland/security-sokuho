@@ -4629,6 +4629,16 @@
    "certain": false,
    "name": null,
    "incident": "news-mxgudw"
+  },
+  {
+   "source": "snext",
+   "url": "https://www.security-next.com/194076",
+   "date": "2026-12-11T08:13:29.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-ihgwae"
   }
  ]
 }
