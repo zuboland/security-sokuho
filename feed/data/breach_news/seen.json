@@ -4632,6 +4632,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/194064",
+   "date": "2026-12-11T11:13:10.000Z",
+   "leak": true,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-jligk9"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/194095",
    "date": "2026-12-11T13:18:19.000Z",
    "leak": true,
