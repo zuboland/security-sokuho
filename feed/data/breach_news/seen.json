@@ -4639,6 +4639,16 @@
    "certain": false,
    "name": null,
    "incident": "news-ihgwae"
+  },
+  {
+   "source": "snext",
+   "url": "https://www.security-next.com/194082",
+   "date": "2026-12-11T09:08:54.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1luzo35"
   }
  ]
 }
