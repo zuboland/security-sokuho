@@ -2,16 +2,6 @@
  "items": [
   {
    "source": "snext",
-   "url": "https://www.security-next.com/192688",
-   "date": "2026-11-11T23:35:05.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-1ryo07n"
-  },
-  {
-   "source": "snext",
    "url": "https://www.security-next.com/192727",
    "date": "2026-11-12T00:43:18.000Z",
    "leak": false,
