@@ -4149,6 +4149,166 @@
    "certain": false,
    "name": null,
    "incident": "news-1moyh62"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57025.html",
+   "date": "2026-12-13T23:00:03.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1qrubay"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57026.html",
+   "date": "2026-12-13T23:00:08.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1612y3x"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57027.html",
+   "date": "2026-12-13T23:00:12.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-srlen4"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57028.html",
+   "date": "2026-12-13T23:00:14.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1xaxf8j"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html",
+   "date": "2026-12-13T23:05:02.000Z",
+   "leak": true,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1fuomwm"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html",
+   "date": "2026-12-13T23:05:06.000Z",
+   "leak": true,
+   "count": 1200,
+   "certain": true,
+   "name": null,
+   "incident": "news-fd71es"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57031.html",
+   "date": "2026-12-13T23:05:09.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-bvgar5"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57032.html",
+   "date": "2026-12-13T23:05:13.000Z",
+   "leak": true,
+   "count": 4390000,
+   "certain": true,
+   "name": "モンベル・ウェブサイト",
+   "incident": "news-jhl272"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57033.html",
+   "date": "2026-12-13T23:05:14.000Z",
+   "leak": true,
+   "count": null,
+   "certain": true,
+   "name": "SEIBU PRINCE CLUB",
+   "incident": "news-1uphuy3"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57034.html",
+   "date": "2026-12-13T23:05:15.000Z",
+   "leak": true,
+   "count": 2860000,
+   "certain": true,
+   "name": "SEIBU PRINCE CLUB",
+   "incident": "news-hkowkw"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57035.html",
+   "date": "2026-12-13T23:05:16.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-139zrct"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57036.html",
+   "date": "2026-12-13T23:05:17.000Z",
+   "leak": true,
+   "count": null,
+   "certain": true,
+   "name": "未加工の本番データ",
+   "incident": "news-9tz64q"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57037.html",
+   "date": "2026-12-13T23:05:18.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-10ffkhz"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57038.html",
+   "date": "2026-12-13T23:05:20.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1wsxscs"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57039.html",
+   "date": "2026-12-13T23:10:02.000Z",
+   "leak": true,
+   "count": null,
+   "certain": true,
+   "name": null,
+   "incident": "news-n9vxcp"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57040.html",
+   "date": "2026-12-13T23:10:05.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1ivzwt5"
   }
  ]
 }
