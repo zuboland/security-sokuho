@@ -4389,6 +4389,166 @@
    "certain": false,
    "name": null,
    "incident": "news-s1577i"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57041.html",
+   "date": "2026-12-14T23:00:03.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-v87aux"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57042.html",
+   "date": "2026-12-14T23:00:09.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-uusxye"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57043.html",
+   "date": "2026-12-14T23:00:11.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-13n5p1v"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57044.html",
+   "date": "2026-12-14T23:00:15.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-vdsra0"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57045.html",
+   "date": "2026-12-14T23:00:18.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-250gw5"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57046.html",
+   "date": "2026-12-14T23:05:02.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-2dvyj6"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57047.html",
+   "date": "2026-12-14T23:05:05.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1yeqhm7"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html",
+   "date": "2026-12-14T23:05:07.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-gav11g"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57049.html",
+   "date": "2026-12-14T23:05:08.000Z",
+   "leak": true,
+   "count": 1568000,
+   "certain": true,
+   "name": null,
+   "incident": "news-jtro9d"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57050.html",
+   "date": "2026-12-14T23:05:09.000Z",
+   "leak": true,
+   "count": null,
+   "certain": true,
+   "name": null,
+   "incident": "news-1ibnzwj"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57051.html",
+   "date": "2026-12-14T23:05:11.000Z",
+   "leak": true,
+   "count": 1700000,
+   "certain": false,
+   "name": null,
+   "incident": "news-nwpct2"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57052.html",
+   "date": "2026-12-14T23:05:12.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-13o7l2h"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57053.html",
+   "date": "2026-12-14T23:05:13.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1rkproc"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57054.html",
+   "date": "2026-12-14T23:10:02.000Z",
+   "leak": true,
+   "count": 666000000,
+   "certain": false,
+   "name": null,
+   "incident": "news-ngbb1b"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57055.html",
+   "date": "2026-12-14T23:10:04.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-h8jxs2"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57056.html",
+   "date": "2026-12-14T23:10:08.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1i4a3qt"
   }
  ]
 }
