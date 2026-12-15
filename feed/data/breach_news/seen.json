@@ -4569,6 +4569,16 @@
    "certain": false,
    "name": null,
    "incident": "news-psgy26"
+  },
+  {
+   "source": "snext",
+   "url": "https://www.security-next.com/194138",
+   "date": "2026-12-15T00:57:15.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1oi10d7"
   }
  ]
 }
