@@ -4629,6 +4629,16 @@
    "certain": false,
    "name": null,
    "incident": "news-1sdsaku"
+  },
+  {
+   "source": "snext",
+   "url": "https://www.security-next.com/194244",
+   "date": "2026-12-15T14:05:03.000Z",
+   "leak": true,
+   "count": null,
+   "certain": true,
+   "name": "NemesIIS",
+   "incident": "news-1d1mf7l"
   }
  ]
 }
