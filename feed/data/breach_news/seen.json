@@ -4602,6 +4602,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/193237",
+   "date": "2026-12-16T13:44:31.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-ktmrok"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/194275",
    "date": "2026-12-16T14:37:57.000Z",
    "leak": true,
