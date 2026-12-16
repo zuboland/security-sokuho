@@ -2,16 +2,6 @@
  "items": [
   {
    "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/11/17/56798.html",
-   "date": "2026-11-16T23:00:03.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-223mzo"
-  },
-  {
-   "source": "scan",
    "url": "https://scan.netsecurity.ne.jp/article/2026/11/17/56799.html",
    "date": "2026-11-16T23:05:03.000Z",
    "leak": true,
