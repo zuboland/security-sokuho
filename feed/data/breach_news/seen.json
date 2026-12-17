@@ -2,16 +2,6 @@
  "items": [
   {
    "source": "snext",
-   "url": "https://www.security-next.com/192972",
-   "date": "2026-11-17T11:10:47.000Z",
-   "leak": true,
-   "count": null,
-   "certain": true,
-   "name": "フィッシング",
-   "incident": "news-e40wkn"
-  },
-  {
-   "source": "snext",
    "url": "https://www.security-next.com/192870",
    "date": "2026-11-17T12:37:11.000Z",
    "leak": false,
