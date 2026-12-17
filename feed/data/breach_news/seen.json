@@ -4602,6 +4602,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/194213",
+   "date": "2026-12-17T13:31:32.000Z",
+   "leak": true,
+   "count": null,
+   "certain": false,
+   "name": "Just MyShop",
+   "incident": "news-74unyx"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/194378",
    "date": "2026-12-17T13:51:14.000Z",
    "leak": false,
