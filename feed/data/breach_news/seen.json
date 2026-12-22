@@ -4452,6 +4452,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/194418",
+   "date": "2026-12-22T11:47:22.000Z",
+   "leak": true,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-1xw4ejy"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/194562",
    "date": "2026-12-22T12:05:58.000Z",
    "leak": false,
@@ -4459,6 +4469,16 @@
    "certain": false,
    "name": null,
    "incident": "news-137ddzw"
+  },
+  {
+   "source": "snext",
+   "url": "https://www.security-next.com/194548",
+   "date": "2026-12-22T14:07:45.000Z",
+   "leak": true,
+   "count": null,
+   "certain": false,
+   "name": "全国書店ネットワークe-hon",
+   "incident": "news-34mqtk"
   },
   {
    "source": "snext",
