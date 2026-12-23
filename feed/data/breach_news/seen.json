@@ -4722,6 +4722,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/194595",
+   "date": "2026-12-23T10:51:45.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-3fvr7q"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/194593",
    "date": "2026-12-23T13:10:13.000Z",
    "leak": false,
