@@ -4679,6 +4679,16 @@
    "certain": false,
    "name": null,
    "incident": "news-vhokzp"
+  },
+  {
+   "source": "scan",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57172.html",
+   "date": "2026-12-25T06:20:03.000Z",
+   "leak": true,
+   "count": 300000,
+   "certain": false,
+   "name": null,
+   "incident": "news-12yc2nn"
   }
  ]
 }
