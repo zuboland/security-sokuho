@@ -4709,6 +4709,16 @@
    "certain": true,
    "name": null,
    "incident": "news-kpgvc5"
+  },
+  {
+   "source": "snext",
+   "url": "https://www.security-next.com/194597",
+   "date": "2026-12-25T14:40:21.000Z",
+   "leak": true,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-2vwjts"
   }
  ]
 }
