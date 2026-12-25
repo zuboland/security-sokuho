@@ -4692,6 +4692,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/194287",
+   "date": "2026-12-25T09:35:28.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-cphaxw"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/194653",
    "date": "2026-12-25T11:23:51.000Z",
    "leak": true,
