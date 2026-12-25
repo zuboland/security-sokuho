@@ -4702,6 +4702,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/194269",
+   "date": "2026-12-25T11:43:20.000Z",
+   "leak": true,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-b1dds4"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/194060",
    "date": "2026-12-25T13:21:25.000Z",
    "leak": true,
