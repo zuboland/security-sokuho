@@ -4422,6 +4422,16 @@
   },
   {
    "source": "snext",
+   "url": "https://www.security-next.com/194727",
+   "date": "2026-12-28T02:47:42.000Z",
+   "leak": false,
+   "count": null,
+   "certain": false,
+   "name": null,
+   "incident": "news-w1hhdp"
+  },
+  {
+   "source": "snext",
    "url": "https://www.security-next.com/194785",
    "date": "2026-12-28T07:18:09.000Z",
    "leak": false,
