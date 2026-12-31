@@ -1,66 +1,6 @@
 {
  "items": [
   {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html",
-   "date": "2026-12-01T23:05:02.000Z",
-   "leak": true,
-   "count": null,
-   "certain": true,
-   "name": "KARTE",
-   "incident": "news-f63v63"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56946.html",
-   "date": "2026-12-01T23:05:05.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-yuzb7o"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html",
-   "date": "2026-12-01T23:05:08.000Z",
-   "leak": true,
-   "count": 100000,
-   "certain": false,
-   "name": "モスのネット注文",
-   "incident": "news-12dvyfl"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html",
-   "date": "2026-12-01T23:05:11.000Z",
-   "leak": true,
-   "count": 1200000,
-   "certain": false,
-   "name": "RAGTAG Online",
-   "incident": "news-19n5me0"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56949.html",
-   "date": "2026-12-01T23:10:02.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-hxqptb"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56950.html",
-   "date": "2026-12-01T23:15:02.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-1vjb5i1"
-  },
-  {
    "source": "snext",
    "url": "https://www.security-next.com/193621",
    "date": "2026-12-02T00:24:00.000Z",
