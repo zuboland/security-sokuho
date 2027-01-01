@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56955.html",
-   "date": "2026-12-02T23:05:02.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-qypsvx"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56956.html",
-   "date": "2026-12-02T23:05:06.000Z",
-   "leak": true,
-   "count": 98000,
-   "certain": false,
-   "name": "エコ・アクション・ポイント",
-   "incident": "news-1x8kefe"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html",
-   "date": "2026-12-02T23:05:10.000Z",
-   "leak": true,
-   "count": 230000,
-   "certain": false,
-   "name": "保守パック Web",
-   "incident": "news-112xoef"
-  },
-  {
-   "source": "scan",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56958.html",
-   "date": "2026-12-02T23:10:03.000Z",
-   "leak": false,
-   "count": null,
-   "certain": false,
-   "name": null,
-   "incident": "news-1pqz5zg"
-  },
-  {
    "source": "snext",
    "url": "https://www.security-next.com/193679",
    "date": "2026-12-03T00:24:53.000Z",
